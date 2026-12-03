@@ -5,7 +5,7 @@ int factorial(int n)
 
     for(i = 1; i <= n; i++)
     {
-        fact = fact * i;
+        fact = fact*i;
     }
 
     return fact;
